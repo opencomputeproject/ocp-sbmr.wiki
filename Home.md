@@ -51,6 +51,6 @@ Specification | _TBD_ | _TBD_ | _TBD_
 
 Event | Title | Recording| Slides
 -- | -- | -- | --
-[OCP EMEA Summit 2026](https://2026ocpemea.fnvirtual.app/a/schedule/)|Establishing Server Remote Management Standards for Arm-based Servers in OCP | [Video](https://www.youtube.com/watch?v=4IE38Y-sAXo) | [Slides](https://drive.google.com/file/d/1HjcT_krGro3xAGZ-GRgXqByeLhsQzooG/view)
+[OCP EMEA Summit 2026](https://www.opencompute.org/events/past-events/2026-ocp-emea-summit)|Establishing Server Remote Management Standards for Arm-based Servers in OCP | [Video](https://www.youtube.com/watch?v=4IE38Y-sAXo) | [Slides](https://drive.google.com/file/d/1HjcT_krGro3xAGZ-GRgXqByeLhsQzooG/view)
 
 
