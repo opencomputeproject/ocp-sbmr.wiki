@@ -28,7 +28,8 @@ The workstream is not focused on:
 
 # Workstream Leadership
 
-_TBD_
+[Dong Wei (Arm)](mailto:dong.wei@arm.com)
+[Samer El-Haj-Mahmoud (Arm)](mailto:samer.el-haj-mahmoud@arm.com)
 
 # Mailing List
 Subscribe to get updates from SBMR WS and provide your feedback via public mailing list [OCP SBMR at Groups.io](https://ocp-all.groups.io/g/ocp-sbmr)
