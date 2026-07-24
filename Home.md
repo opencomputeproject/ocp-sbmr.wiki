@@ -47,7 +47,7 @@ Specification | _TBD_ | _TBD_ | _TBD_
 
 Type | Title | Revision | Date
 -- | -- | -- | --
-Specification | _TBD_ | _TBD_ | _TBD_
+Arm Historical Specification| [Arm Server Base Manageability Requirements (SBMR)](https://developer.arm.com/documentation/den0069/f/) | 3.0 ALP2 |09 Oct 2025
 
 # Presentations
 
