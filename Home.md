@@ -32,8 +32,8 @@ The workstream is not focused on:
 
 [Samer El-Haj-Mahmoud (Arm)](mailto:samer.el-haj-mahmoud@arm.com)
 
-# Mailing List
-Subscribe to get updates from SBMR WS and provide your feedback via public mailing list [OCP SBMR at Groups.io](https://ocp-all.groups.io/g/ocp-sbmr)
+# Questions
+If you have any questions, or would like to join this working stream, send an e-mail address to the following e-mail alias: [ocp-sbmr@OCP-All.groups.io](mailto:ocp-sbmr@OCP-All.groups.io) 
 
 # Published Documents
 
