@@ -41,7 +41,7 @@ If you have any questions, or would like to join this working stream, please sen
 
 Type | Title | Revision | Date
 -- | -- | -- | --
-Specification | _TBD_ | _TBD_ | _TBD_
+Specification | [OCP Server Base Manageability Requirements (SBMR)](https://drive.google.com/file/d/1WArqQgpoZlwmOMs8aOggSoWUVL9fGhwN/view?usp=sharing) | 3.0 ALP4 (WIP) | 23 Sept 2026
 
 ## Historical
 
